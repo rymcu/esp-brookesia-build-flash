@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.zip
+*.bin
+*.elf
+*.map
+build/
+packages/
+.vscode/
+.idea/

@@ -1,0 +1,4 @@
+interface:
+  display_name: "ESP-Brookesia Build, Package & Flash"
+  short_description: "Build, merge, flash, and verify ESP-Brookesia boards"
+  default_prompt: "Use $esp-brookesia-build-flash to regenerate board config when needed, build the chatbot example, package merged firmware with the bundled skill script, and flash or verify the board."
